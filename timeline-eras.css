@@ -13,6 +13,7 @@
   font-family: 'Labrada', serif !important;
   font-weight: 700 !important;
   font-style: italic !important;
+  text-transform: capitalize;
 }
 
 /* Stack the two eras: Egypt on top, Mesopotamia below */
@@ -20,6 +21,3 @@
 .tl-timeera.tl-timeera-color1 { bottom: 40px !important; }
 .tl-timeera.tl-timeera-color2 { bottom: 0 !important; }
 .tl-timeera .tl-timeera-content-container .tl-timeera-content { padding: 3px !important; }
-
-.tl-timeline h2.tl-headline,
-.tl-timeline h2.tl-headline a { text-transform: none !important; color: pink;}
