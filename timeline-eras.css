@@ -16,6 +16,10 @@
   text-transform: none !important;
 }
 
+.tl-timeline .tl-text h2.tl-headline, .tl-timeline .tl-text h2.tl-headline a {
+    text-transform: none;
+}
+
 /* Stack the two eras: Egypt on top, Mesopotamia below */
 .tl-timeera { height: 40px !important; }
 .tl-timeera.tl-timeera-color1 { bottom: 40px !important; }
