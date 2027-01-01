@@ -1,0 +1,5 @@
+/* Stack the two eras: Egypt on top, Mesopotamia below */
+.tl-timeera { height: 20px !important; }
+.tl-timeera.tl-timeera-color1 { bottom: 20px !important; }
+.tl-timeera.tl-timeera-color2 { bottom: 0 !important; }
+.tl-timeera .tl-timeera-content-container .tl-timeera-content { padding: 3px !important; }
