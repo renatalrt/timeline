@@ -1,3 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Labrada:ital,wght@1,700&family=Plus+Jakarta+Sans:wght@500&display=swap');
+
+/* Text: Plus Jakarta Sans Medium 500 */
+.tl-timeline, .tl-timeline p, .tl-timeline h1, .tl-timeline h2, .tl-timeline h3,
+.tl-timeline h4, .tl-timeline h5, .tl-timeline h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 500 !important;
+}
+
+/* Slide titles: Labrada Bold 700 Italic */
+.tl-timeline .tl-text h2.tl-headline,
+.tl-timeline .tl-text h2.tl-headline a {
+  font-family: 'Labrada', serif !important;
+  font-weight: 700 !important;
+  font-style: italic !important;
+}
+
 /* Stack the two eras: Egypt on top, Mesopotamia below */
 .tl-timeera { height: 40px !important; }
 .tl-timeera.tl-timeera-color1 { bottom: 40px !important; }
