@@ -13,7 +13,7 @@
   font-family: 'Labrada', serif !important;
   font-weight: 700 !important;
   font-style: italic !important;
-  text-transform: capitalize;
+  text-transform: none !important;
 }
 
 /* Stack the two eras: Egypt on top, Mesopotamia below */
